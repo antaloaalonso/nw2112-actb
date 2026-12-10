@@ -3,5 +3,5 @@ description: leaf
 runs:
   using: composite
   steps:
-    - run: echo "ACTB-MARK=B1"
+    - run: echo "ACTB-MARK=B2-UNPINNED"
       shell: bash
